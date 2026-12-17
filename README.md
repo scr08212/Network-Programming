@@ -1,4 +1,4 @@
-# Network Programming
+# TCP/UDP 통신 프로그램
 
 **C++ / WinSock2 기반 TCP·UDP 멀티 클라이언트 통신 애플리케이션**
 
